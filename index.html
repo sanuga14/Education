@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A/L 2027 - අපි ගොඩ යමු!</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#fff7ed;color:#1c1917}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:#fff;position:sticky;top:0;box-shadow:0 2px 15px rgba(0,0,0,.07);z-index:10}
+.logo{font-size:23px;font-weight:900}
+.logo span{color:#ea580c}
+nav a{text-decoration:none;color:#444;font-weight:700;font-size:14px;margin-left:16px}
+.btn{background:#ea580c;color:#fff!important;padding:10px 20px;border-radius:50px}
+.hero{text-align:center;padding:50px 5% 30px;background:linear-gradient(180deg,#ffedd5,#fff7ed)}
+.hero h1{font-size:40px;line-height:1.1}
+.hero h1 span{color:#ea580c}
+.hero p{color:#666;margin:15px auto;max-width:600px;line-height:1.6}
+.count{display:flex;justify-content:center;gap:12px;margin:25px 0}
+.box{background:#1c1917;color:#fff;padding:16px 10px;border-radius:16px;min-width:75px}
+.box b{font-size:28px;display:block}
+.box span{font-size:12px;opacity:.7}
+.section{padding:40px 5%;text-align:center}
+.section h2{font-size:28px}
+.cards{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:25px}
+.card{background:#fff;padding:25px;border-radius:20px;width:300px;text-align:left;box-shadow:0 10px 25px rgba(0,0,0,.06);border-top:5px solid #ea580c}
+.card h3{margin-bottom:6px}
+.card p{color:#666;font-size:14px;line-height:1.5}
+.card a{display:inline-block;margin-top:12px;color:#ea580c;font-weight:800;text-decoration:none}
+.subjects{background:#fff}
+.sub{padding:18px;border-radius:16px;width:160px;margin:8px;display:inline-block;font-weight:800}
+.time-table{max-width:650px;margin:25px auto;background:#fff;border-radius:20px;overflow:hidden;text-align:left;box-shadow:0 10px 25px rgba(0,0,0,.06)}
+.row{display:flex;justify-content:space-between;padding:15px 20px;border-bottom:1px solid #f0f0f0}
+.row b{color:#ea580c}
+.motivate{background:#1c1917;color:#fff;padding:40px 5%;border-radius:25px;margin:20px 5%;text-align:center}
+.motivate h2{font-size:24px;line-height:1.4}
+input{width:100%;padding:13px;margin:8px 0;border:1.5px solid #ddd;border-radius:12px;font-size:15px}
+button{width:100%;padding:14px;background:#ea580c;color:#fff;border:none;border-radius:12px;font-weight:800;font-size:16px}
+footer{text-align:center;padding:25px;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">A/L <span>2027 🚀</span></div>
+<div><a href="#sub">Subjects</a><a href="#notes">Notes</a><a href="#time" class="btn">Join Now</a></div>
+</nav>
+
+<div class="hero">
+<p style="color:#ea580c;font-weight:800">✨ 2027 A/L BATCH - අපිට තාම කාලය තියෙනවා!</p>
+<h1>2027 A/L <span>ගොඩ යන්න</span><br>අදින්ම පටන් ගමු!</h1>
+<p>Notes, Past Papers, Timetable, Motivation - හැමදේම එකම තැනකින්. තනියම පාඩම් කරන්න එපා, අපිත් එක්ක පාඩම් කරමු.</p>
+<div class="count">
+<div class="box"><b id="d">0</b><span>DAYS</span></div>
+<div class="box"><b id="h">0</b><span>HOURS</span></div>
+<div class="box"><b id="m">0</b><span>MINS</span></div>
+<div class="box"><b id="s">0</b><span>SECS</span></div>
+</div>
+<p style="font-size:13px">A/L විභාගයට තියෙන කාලය 👆</p>
+</div>
+
+<div class="section subjects" id="sub">
+<h2>ඔයාගේ Stream එක තෝරන්න</h2>
+<div style="margin-top:20px">
+<div class="sub" style="background:#fee2e2">🧮 Maths</div>
+<div class="sub" style="background:#dcfce7">🧬 Bio Science</div>
+<div class="sub" style="background:#dbeafe">💼 Commerce</div>
+<div class="sub" style="background:#fef9c3">🎨 Arts</div>
+<div class="sub" style="background:#e0e7ff">⚙️ Tech</div>
+</div>
+</div>
+
+<div class="section" id="notes">
+<h2>🔥 Free Notes & Papers</h2>
+<div class="cards">
+<div class="card"><h3>📚 Combined Maths Notes</h3><p>2025-2026 Term Test Papers + Short Notes ඔක්කොම PDF විදිහට.</p><a href="#">Download →</a></div>
+<div class="card" style="border-color:#16a34a"><h3>🧬 Biology - Cell</h3><p>Cell එකේ ඉදලා සම්පූර්ණ Notes. Diagram එක්කම ලේසියෙන් මතක හිටින විදිහට.</p><a href="#" style="color:#16a34a">Download →</a></div>
+<div class="card" style="border-color:#2563eb"><h3>💼 Accounting Papers</h3><p>Last 10 Years Past Papers + Marking Schemes. Commerce අයටම විශේෂයි.</p><a href="#" style="color:#2563eb">Download →</a></div>
+</div>
+</div>
+
+<div class="section" style="background:#fff" id="time">
+<h2>⏰ අපේ Daily Timetable</h2>
+<div class="time-table">
+<div class="row"><span>🌅 උදේ 5.00 - 6.30</span><b>Maths / Theory</b></div>
+<div class="row"><span>🏫 උදේ 7.30 - 1.30</span><b>School / Class</b></div>
+<div class="row"><span>🌤️ හවස 4.00 - 6.00</span><b>Past Papers</b></div>
+<div class="row"><span>🌙 රෑ 7.00 - 10.00</span><b>Revision + Notes</b></div>
+<div class="row"><span>📵 රෑ 10.00න් පස්සේ</span><b>Phone OFF - නිදාගන්න</b></div>
+</div>
+</div>
+
+<div class="motivate">
+<h2>"2027 A/L එකේ<br>Island First වෙන්නේ ඔයා වෙන්න පුළුවන්!"</h2>
+<p style="opacity:.7;margin-top:12px">දවසට පැය 1ක් වත් පාඩම් කරපන්. අද පටන් ගත්තොත් ඔයා දිනනවා.</p>
+<button onclick="join()" style="max-width:300px;margin-top:20px;background:#fff;color:#000">🔥 WhatsApp Group එකට Join වෙන්න</button>
+<p id="msg" style="color:#facc15;margin-top:12px;font-weight:700"></p>
+</div>
+
+<div class="section">
+<h2>📝 Free Class එක Book කරගන්න</h2>
+<div style="max-width:450px;margin:20px auto;background:#fff;padding:25px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.06);text-align:left">
+<label>නම</label><input id="name" placeholder="ඔයාගේ නම">
+<label>Stream එක</label><input placeholder="Maths / Bio / Commerce / Arts">
+<button onclick="book()">Book කරන්න</button>
+</div>
+</div>
+
+<footer>Made with ❤️ for 2027 A/L Batch | Colombo</footer>
+
+<script>
+// Countdown to A/L 2027 - Aug 10 2027
+let target = new Date('2027-08-10T08:00:00').getTime();
+function update(){
+ let now = new Date().getTime();
+ let diff = target - now;
+ let d = Math.floor(diff/(1000*60*60*24));
+ let h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+ let mi = Math.floor((diff%(1000*60*60))/(1000*60));
+ let s = Math.floor((diff%(1000*60))/1000);
+ document.getElementById('d').innerText=d;
+ document.getElementById('h').innerText=h;
+ document.getElementById('m').innerText=mi;
+ document.getElementById('s').innerText=s;
+}
+setInterval(update,1000); update();
+function book(){
+ let n=document.getElementById('name').value;
+ if(!n){alert('නම දාන්න අයියේ!');return;}
+ alert('ස්තූතියි '+n+'! ඔයාගේ Booking එක හරි!');
+}
+function join(){ document.getElementById('msg').innerText='Link එක ඔයාගේ WhatsApp එකට එවුවා! Check කරලා බලන්න ❤️'; }
+</script>
+</body>
+</html>
